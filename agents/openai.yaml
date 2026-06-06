@@ -1,0 +1,7 @@
+interface:
+  display_name: "ArkTS AI Guard"
+  short_description: "Prevent AI ArkTS syntax mistakes"
+  default_prompt: "Use $arkts-ai-guard-en to write or repair HarmonyOS ArkTS code with an ArkTS self-review."
+policy:
+  allow_implicit_invocation: true
+
